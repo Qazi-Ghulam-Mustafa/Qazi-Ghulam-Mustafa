@@ -93,6 +93,36 @@ Git | GitHub | VS Code | Postman
 ![GitHub Streak](https://streak-stats.demolab.com?user=Qazi-Ghulam-Mustafa&theme=tokyonight&hide_border=true)
 
 
+### 🎯 Currently Exploring
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Data%20Science-Learning-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Exploring-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-Exploring-8A2BE2?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Full%20Stack-Development-38B2AC?style=flat-square&logo=javascript&logoColor=white" />
+</p>
+
+
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Qazi-Ghulam-Mustafa&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" />
+</p>
+
+### 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/qazi-ghulam-mustafa-a77b68362/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://ghulammustafaportfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://github.com/Qazi-Ghulam-Mustafa">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
 
 
 </div>
@@ -108,11 +138,6 @@ Git | GitHub | VS Code | Postman
 
 </div>
 
-## 🤝 Connect With Me
-
-- **LinkedIn:** [Connect with me](https://linkedin.com/in/qazi-ghulam-mustafa-a77b68362/)
-- **Portfolio:** [Visit my portfolio](https://ghulammustafaportfolio.netlify.app/)
-- **GitHub:** [Explore my repositories](https://github.com/Qazi-Ghulam-Mustafa)
 
 ---
 
