@@ -80,11 +80,9 @@ Git | GitHub | VS Code | Postman
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Qazi-Ghulam-Mustafa&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
-### 📈 Contribution Activity
+### 👀 Profile Visitors
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Qazi-Ghulam-Mustafa&theme=tokyo-night&hide_border=true)
-
-<div align="center">
+![Visitors](https://komarev.com/ghpvc/?username=Qazi-Ghulam-Mustafa&color=blueviolet&style=flat-square)
 
 ### 💡 Developer Mindset
 
