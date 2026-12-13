@@ -1,6 +1,10 @@
 
 <p align="center">
-  <img src="./Visuals" width="100%" alt="Qazi Ghulam Mustafa - Full Stack Developer"/>
+  <img
+    src="./9b3cb247-7bb1-49f7-bf81-320f95c3623a.png"
+    alt="Qazi Ghulam Mustafa - Full Stack Developer"
+    width="100%"
+  />
 </p>
 
 
