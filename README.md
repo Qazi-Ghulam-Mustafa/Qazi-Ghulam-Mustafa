@@ -109,19 +109,23 @@ Git | GitHub | VS Code | Postman
   <img src="https://github-profile-trophy.vercel.app/?username=Qazi-Ghulam-Mustafa&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" />
 </p>
 
+
 ### 🌐 Connect With Me
 
 <p align="center">
   <a href="https://linkedin.com/in/qazi-ghulam-mustafa-a77b68362/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://ghulammustafaportfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://cdn.simpleicons.org/vercel/white" width="45" alt="Portfolio" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://github.com/Qazi-Ghulam-Mustafa">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub" />
   </a>
 </p>
+
 
 
 
