@@ -83,12 +83,20 @@ Git | GitHub | VS Code | Postman
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Qazi-Ghulam-Mustafa&theme=tokyonight&hide_border=true)
 
+
 ### ⚡ GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Qazi-Ghulam-Mustafa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Qazi-Ghulam-Mustafa&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Qazi-Ghulam-Mustafa&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
+
+### 💻 Most Used Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,react,nextjs,nodejs,express,mongodb,firebase,supabase,tailwind,bootstrap,git,github,vscode&theme=dark" />
+</p>
+
 
 ### 💻 Most Used Languages
 
