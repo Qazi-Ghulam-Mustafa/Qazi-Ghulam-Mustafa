@@ -44,6 +44,20 @@ Building modern web applications and exploring Data Science & AI.
 - Digi Billing – Point of sale Complete Software
 - EstateX - Complete Real State Market place
 
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Qazi-Ghulam-Mustafa&show_icons=true&theme=tokyonight)
+
+### 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Qazi-Ghulam-Mustafa&theme=tokyonight)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Qazi-Ghulam-Mustafa&layout=compact&theme=tokyonight)
+
+
 ### 🤝 Connect With Me
 
 - LinkedIn: https://linkedin.com/in/qazi-ghulam-mustafa-a77b68362/
