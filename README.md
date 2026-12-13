@@ -65,8 +65,8 @@ Git | GitHub | VS Code | Postman
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Qazi-Ghulam-Mustafa&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"
-    alt="Qazi's GitHub Contribution Graph"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Qazi-Ghulam-Mustafa&theme=github-compact&hide_border=true"
+    alt="GitHub Contribution Activity"
     width="100%"
   />
 </p>
