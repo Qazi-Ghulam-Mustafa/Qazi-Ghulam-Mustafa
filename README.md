@@ -61,6 +61,10 @@ Git | GitHub | VS Code | Postman
 | **Digi Billing** | Point of Sale (POS) Software |
 | **EstateX** | Real Estate Marketplace |
 
+### 📈 Contribution Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Qazi-Ghulam-Mustafa&theme=tokyo-night&hide_border=true)
+
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -74,6 +78,17 @@ Git | GitHub | VS Code | Postman
 ### 💻 Most Used Languages
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Qazi-Ghulam-Mustafa&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+### 📈 Contribution Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Qazi-Ghulam-Mustafa&theme=tokyo-night&hide_border=true)
+
+<div align="center">
+
+### 💡 Developer Mindset
+
+"Great software is built through curiosity, consistency, and continuous learning."
 
 </div>
 
