@@ -82,7 +82,7 @@ Git | GitHub | VS Code | Postman
 </div>
 ### 👀 Profile Visitors
 
-![Visitors](https://komarev.com/ghpvc/?username=Qazi-Ghulam-Mustafa&color=blueviolet&style=flat-square)
+![Visitors]2000
 
 ### 💡 Developer Mindset
 
