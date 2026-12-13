@@ -73,16 +73,6 @@ Git | GitHub | VS Code | Postman
 </p>
 
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Qazi-Ghulam-Mustafa&show_icons=true&theme=tokyonight&hide_border=true)
-
-### 🔥 Contribution Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Qazi-Ghulam-Mustafa&theme=tokyonight&hide_border=true)
-
 
 ### ⚡ GitHub Statistics
 
@@ -98,9 +88,12 @@ Git | GitHub | VS Code | Postman
 </p>
 
 
-### 💻 Most Used Languages
+### 🔥 Contribution Streak
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Qazi-Ghulam-Mustafa&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=Qazi-Ghulam-Mustafa&theme=tokyonight&hide_border=true)
+
+
+
 
 </div>
 ### 👀 Profile Visitors
