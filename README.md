@@ -61,15 +61,17 @@ Git | GitHub | VS Code | Postman
 | **Digi Billing** | Point of Sale (POS) Software |
 | **EstateX** | Real Estate Marketplace |
 
+
 ### 📈 Contribution Activity
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Qazi-Ghulam-Mustafa&theme=github-compact&hide_border=true"
-    alt="GitHub Contribution Activity"
+    src="https://gitshine.com/graph?username=Qazi-Ghulam-Mustafa&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"
+    alt="Qazi Ghulam Mustafa's GitHub Activity Graph"
     width="100%"
   />
 </p>
+
 
 ## 📊 GitHub Statistics
 
