@@ -63,7 +63,13 @@ Git | GitHub | VS Code | Postman
 
 ### 📈 Contribution Activity
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Qazi-Ghulam-Mustafa&theme=tokyo-night&hide_border=true)
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Qazi-Ghulam-Mustafa&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"
+    alt="Qazi's GitHub Contribution Graph"
+    width="100%"
+  />
+</p>
 
 ## 📊 GitHub Statistics
 
@@ -82,7 +88,9 @@ Git | GitHub | VS Code | Postman
 </div>
 ### 👀 Profile Visitors
 
-![Visitors]2000
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Qazi-Ghulam-Mustafa&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile Visitors" />
+</p>
 
 ### 💡 Developer Mindset
 
