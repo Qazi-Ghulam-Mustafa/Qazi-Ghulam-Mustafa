@@ -1,71 +1,94 @@
+ <div align="center">
 
-<p align="center">
-  <img
-    src="./9b3cb247-7bb1-49f7-bf81-320f95c3623a.png"
-    alt="Qazi Ghulam Mustafa - Full Stack Developer"
-    width="100%"
-  />
-</p>
+<img src="./9b3cb247-7bb1-49f7-bf81-320f95c3623a.png" width="100%" alt="Qazi Ghulam Mustafa - Full Stack Developer"/>
 
+# Hi, I'm Qazi Ghulam Mustafa 👋
 
-<h1 align="center">Hi, I'm Qazi Ghulam Mustafa 👋</h1>
+### Full Stack Developer | MERN Stack Developer | Cross-Platform Mobile App Developer | Data Science & AI Enthusiast
 
-<h3 align="center">
-Full Stack Developer | MERN Stack Developer | Cross Plateform Mobile App Developer | Data Scientist | 
-</h3>
+Building modern web and mobile applications while exploring Data Science and Artificial Intelligence.
 
-<p align="center">
-Building modern web applications and exploring Data Science & AI.
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=googlechrome)](https://ghulammustafaportfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/qazi-ghulam-mustafa-a77b68362/)
+
+</div>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 💻 Full Stack Developer (Mern Stack)
-- 🌱 Exploring Data Science, Python & AI
-- ⚛️ Passionate about React.js and Nodejs, Express.js and SQL and No SQL Data Bases
-- 🚀 Building practical projects and learning new technologies
-- 🎯 Focused on continuous learning and problem-solving
+- 💻 Full Stack Developer specializing in the MERN Stack.
+- 📱 Interested in building cross-platform mobile applications.
+- ⚛️ Passionate about React.js, Node.js and Express.js.
+- 🗄️ Working with SQL and NoSQL databases.
+- 🌱 Exploring Python, Data Science, Machine Learning and AI.
+- 🚀 Building practical projects and real-world software solutions.
+- 🎯 Focused on continuous learning, problem-solving and improving my development skills.
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-- **Languages:** JavaScript, Python, HTML, CSS
-- **Frontend:** React.js, Next.js, Tailwind CSS, Bootstrap, MUI
-- **Backend:** Node.js, Express.js, Python
-- **Database:** MongoDB, Firebase, Supabase
-- **Tools:** Git, GitHub, VS Code
+**Programming Languages**
 
-### 🚀 Featured Projects
+JavaScript | Python | HTML5 | CSS3
 
-- Talk Shak – Real-time Chat Application
-- EstateHub – Real Estate Platform
-- LMS Application – Learning Managment System
-- Digi Billing – Point of sale Complete Software
-- EstateX - Complete Real State Market place
+**Frontend Development**
 
+React.js | Next.js | Tailwind CSS | Bootstrap | Material UI
 
-### 📊 GitHub Statistics
+**Backend Development**
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Qazi-Ghulam-Mustafa&show_icons=true&theme=tokyonight)
+Node.js | Express.js
+
+**Mobile App Development**
+
+React Native | Expo
+
+**Databases**
+
+MongoDB | Firebase | Supabase | SQL
+
+**Tools & Technologies**
+
+Git | GitHub | VS Code | Postman
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| **Talk Shak** | Real-time Chat Application |
+| **EstateHub** | Real Estate Management Platform |
+| **LMS Application** | Learning Management System |
+| **Digi Billing** | Point of Sale (POS) Software |
+| **EstateX** | Real Estate Marketplace |
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Qazi-Ghulam-Mustafa&show_icons=true&theme=tokyonight&hide_border=true)
 
 ### 🔥 Contribution Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Qazi-Ghulam-Mustafa&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=Qazi-Ghulam-Mustafa&theme=tokyonight&hide_border=true)
 
 ### 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Qazi-Ghulam-Mustafa&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Qazi-Ghulam-Mustafa&layout=compact&theme=tokyonight&hide_border=true)
 
+</div>
 
-### 🤝 Connect With Me
+## 🤝 Connect With Me
 
-- LinkedIn: https://linkedin.com/in/qazi-ghulam-mustafa-a77b68362/
-- Portfolio: https://ghulammustafaportfolio.netlify.app/
-- GitHub: https://github.com/Qazi-Ghulam-Mustafa
+- **LinkedIn:** [Connect with me](https://linkedin.com/in/qazi-ghulam-mustafa-a77b68362/)
+- **Portfolio:** [Visit my portfolio](https://ghulammustafaportfolio.netlify.app/)
+- **GitHub:** [Explore my repositories](https://github.com/Qazi-Ghulam-Mustafa)
 
 ---
 
-<p align="center">
-  Thanks for visiting my profile! ⭐
-</p>
+<div align="center">
+
+### Thanks for visiting my profile! ⭐
+
+*Keep Learning | Keep Building | Keep Growing*
+
+</div>
