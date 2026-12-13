@@ -1,3 +1,9 @@
+
+<p align="center">
+  <img src="./Visuals" width="100%" alt="Qazi Ghulam Mustafa - Full Stack Developer"/>
+</p>
+
+
 <h1 align="center">Hi, I'm Qazi Ghulam Mustafa 👋</h1>
 
 <h3 align="center">
