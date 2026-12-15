@@ -1,9 +1,8 @@
  <div align="center">
 
-
 <p align="center">
   <img
-    src="./profile-banner.webp"
+    src="./Linkedin%20Banner.png"
     alt="Qazi Ghulam Mustafa - Full Stack Developer"
     width="100%"
   />
